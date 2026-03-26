@@ -1,0 +1,101 @@
+:root {
+    --primary: #ff4d6d;
+    --bg: #0f0f1a;
+    --card: rgba(255,255,255,0.08);
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle, #1a1a2e, #0f0f1a);
+    color: white;
+}
+
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CARD */
+.card {
+    width: 90%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    background: var(--card);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+/* SCREEN */
+.screen { display: none; }
+.screen.active { display: block; animation: fade 0.5s; }
+
+@keyframes fade {
+    from {opacity:0; transform:translateY(10px);}
+    to {opacity:1;}
+}
+
+/* BUTTON */
+.btn {
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+.btn.primary { background: var(--primary); color: white; }
+.btn.ghost { background: transparent; border:1px solid #aaa; color:#aaa; }
+.btn:hover { transform: scale(1.05); }
+
+/* GRID */
+.choices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* INPUT */
+.input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+}
+
+/* TIMER */
+.timer {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+/* CHAT */
+.chat-box {
+    height: 200px;
+    overflow-y: auto;
+    background: rgba(255,255,255,0.05);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: left;
+    margin-bottom: 10px;
+}
+.msg { margin:5px 0; }
+.me { text-align:right; color:#00ffcc; }
+.bot { text-align:left; }
+
+/* FOTO */
+.photo {
+    width: 100%;
+    filter: sepia(1) blur(8px);
+    transition: 2s;
+    animation: zoom 8s infinite alternate;
+}
+@keyframes zoom {
+    from {transform:scale(1);}
+    to {transform:scale(1.1);}
+}

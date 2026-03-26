@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="card">
+
+    <!-- INTRO -->
+    <section id="intro" class="screen active">
+      <h1>Game Ini Tidak Mudah 😏</h1>
+      <p>Kamu harus fokus ya...</p>
+      <button class="btn primary" onclick="startGame()">Mulai</button>
+    </section>
+
+    <!-- LEVEL 1 -->
+    <section id="lvl1" class="screen">
+      <h2>Pilih Jalan</h2>
+      <div id="choices" class="choices"></div>
+      <p id="text1" class="hint"></p>
+    </section>
+
+    <!-- LEVEL 2 -->
+    <section id="lvl2" class="screen">
+      <h2>Ingat Ini</h2>
+      <p id="memoryText"></p>
+      <input id="jawaban" class="input" placeholder="Ketik jawaban...">
+      <button class="btn primary" onclick="cekMemory()">Jawab</button>
+    </section>
+
+    <!-- TIMER -->
+    <section id="lvl3" class="screen">
+      <h2>Waktu Terbatas ⏳</h2>
+      <div id="timer" class="timer">10</div>
+    </section>
+
+    <!-- CHAT -->
+    <section id="chat" class="screen">
+      <h2>Ngobrol Dulu 😊</h2>
+      <div id="chatBox" class="chat-box"></div>
+      <div class="chat-input">
+        <input id="chatInput" placeholder="Ketik sesuatu...">
+        <button onclick="sendChat()">Kirim</button>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section id="final" class="screen">
+      <div class="photo-wrap">
+        <img src="foto.jpg" class="photo">
+      </div>
+
+      <h2>Plot Twist ❤️</h2>
+      <p id="finalText"></p>
+
+      <div class="actions">
+        <button class="btn primary" onclick="yes()">Iya 😍</button>
+        <button class="btn ghost" onmouseover="kabur()">Tidak 😝</button>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
